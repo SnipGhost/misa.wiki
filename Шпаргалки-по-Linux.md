@@ -59,3 +59,5 @@ chmod +x script.sh
 ### В Linux man-ах есть все. Абсолютно все.
 <img src="https://habrastorage.org/getpro/habr/post_images/5a0/ba4/19d/5a0ba419d1e5a09c942d15c3adf9d7aa.png">  
 <img src="https://habrastorage.org/getpro/habr/post_images/796/b68/4dc/796b684dc9f4202b8e4661f677d17061.png">
+
+### <p align="right"> Автор: [Михаил Кучеренко "SnipGhost"](https://vk.com/snipghost), 01.10.2017 </p>
