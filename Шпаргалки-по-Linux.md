@@ -5,9 +5,13 @@
 - [Права доступа на русском](http://help.ubuntu.ru/wiki/%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D1%8B%D0%B5_%D0%BF%D1%80%D0%B0%D0%B2%D0%B0_unix)
 - [Права доступа на английском](https://wiki.archlinux.org/index.php/File_permissions_and_attributes)
 - [Материалы курса BALinux Технопарк@mail.ru](https://cloud.mail.ru/public/EoT2/zPeiH9mup)
+- [Где смотреть логи](https://habrahabr.ru/post/332502/)
+- [Работа с фоновыми процессами, fg](https://rtfm.co.ua/linux-upravlenie-fonovymi-processami/)
+- [Фоновые процессы на Хабре](https://habrahabr.ru/post/112539/)
+- [SSH ForwardAgent](https://debian.pro/567)
 
 #### Команды Linux
-- [Справочник по Linux-командам, использовать с CTRL+F](https://putty.org.ru/articles/unix-linux-ref.html)
+- [Справочник по Linux-командам, CTRL+F](https://putty.org.ru/articles/unix-linux-ref.html)
 - [Немного команд-лайфхаков](https://habrahabr.ru/post/228999/)
 - [Человеко-читаемое, для новичков](https://losst.ru/42-komandy-linux-kotorye-vy-dolzhny-znat)
 - [Очень большой бытовой набор команд, CTRL+F](http://forum.ubuntu.ru/index.php?topic=14535.15)
@@ -15,6 +19,7 @@
 #### Работа с программами
 - [Команды vim](https://vim.rtorr.com/lang/ru/)
 - [Команды nano](http://help.ubuntu.ru/wiki/nano)
+- [Настройка SSH](http://help.ubuntu.ru/wiki/ssh)
 
 ## Полезно для начинающего
 
