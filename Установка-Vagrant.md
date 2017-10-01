@@ -1,4 +1,6 @@
 ## Что такое Vagrant и VirtualBox?
+[VirtualBox][vb-site] (Oracle VM VirtualBox) — программный продукт виртуализации для всех операционных систем. Если по-простому - позволяет устанавливать виртуальные машины, т.е. настраивать себе внутри основной операционной системы - несколько других, запускающихся не на реальной машине, а на их эмуляции. [(Wikipedia)](https://ru.wikipedia.org/wiki/VirtualBox)
+
 [Vagrant][vagrant-site] (с англ. — «бродяга») — свободное и открытое программное обеспечение для создания и конфигурирования виртуальной среды разработки. Является обёрткой для программного обеспечения виртуализации, например VirtualBox, и средств управления конфигурациями, такими как Chef, Salt и Puppet. [(Wikipedia)](https://ru.wikipedia.org/wiki/Vagrant)
 
 ## Зачем это нужно?
@@ -63,6 +65,7 @@ vagrant status
 
 ### <p align="right"> Автор: [Михаил Кучеренко "SnipGhost"](https://vk.com/snipghost), 01.10.2017 </p>
 
+[vb-site]: https://www.virtualbox.org/
 [vagrant-site]: https://www.vagrantup.com/
 [ruby-site]: https://www.ruby-lang.org/ru/
 [bash-wiki]: https://ru.wikipedia.org/wiki/Bash
