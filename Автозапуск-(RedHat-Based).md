@@ -62,3 +62,5 @@ chkconfig --level 345 myscript on
 # Check the script is indeed enabled - you should see "on" for the levels you selected
 chkconfig --list | grep myscript
 ```
+
+### <p align="right"> Автор: [Михаил Кучеренко "SnipGhost"](https://vk.com/snipghost), 01.10.2017 </p>
