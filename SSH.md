@@ -48,3 +48,5 @@ scp -p 2222 snipghost@192.168.1.2:/full/path/to/file /path/to/put/here
 ```
 
 Все настройки можно прописать в файл `~/.ssh/config`
+
+### <p align="right"> Автор: [Михаил Кучеренко "SnipGhost"](https://vk.com/snipghost), 01.10.2017 </p>
