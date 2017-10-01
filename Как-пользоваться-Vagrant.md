@@ -105,3 +105,5 @@ Vagrant.configure("2") do |config|
 
 end
 ```
+
+### <p align="right"> Автор: [Михаил Кучеренко "SnipGhost"](https://vk.com/snipghost), 01.10.2017 </p>
