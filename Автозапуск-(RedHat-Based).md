@@ -1,4 +1,6 @@
-## Настройка автозапуска на RedHat-Based дистриутиве (Fedora, CentOS, RHEL)
+## Настройка автозапуска 
+
+**На RedHat-Based дистриутиве (Fedora, CentOS, RHEL)**
 
 ```bash
 nano /etc/init.d/myscript
