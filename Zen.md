@@ -2,7 +2,7 @@
 
 Почему? Да потому что так ваш код будет красивее, а зачастую и эффективнее.  
 
-**ВСЕГДА** стоит помнить об этих [трех принципах](https://habrahabr.ru/post/144611/):
+**ВСЕГДА** стоит помнить об этих [трех принципах][habr-3-p]:
 
 - **KISS** (Keep It Simple Stupid - делай это проще, идиот!)  
 Гласит, что для решения поставленных задач необходимо выбирать наиболее простое решение.
@@ -11,7 +11,12 @@
 - **DRY** (Don’t Repeat Yourself - не повторяйся, или **DIE** - Duplication Is Evil)  
 Этот принцип призывает вас воздержаться от дублирования кода. 
 
-А еще стоит прочитать [эту статью](https://tproger.ru/translations/15-rules-for-writing-quality-code/).
+А еще стоит прочитать [эту статью][tproger-15-p].
+
+[habr-3-p]: https://habrahabr.ru/post/144611/
+[tproger-15-p]: https://tproger.ru/translations/15-rules-for-writing-quality-code/
+
+---
 
 ## AutoFmt
 
@@ -51,15 +56,16 @@
 
 [Microsoft C# style][msdn-cs] - Соглашения о написании кода на C#
 
-[Соглашения по оформлению кода команды RSDN](http://rsdn.org/?article/mag/200401/codestyle.XML)
+[Соглашения по оформлению кода команды RSDN][team-code-cs]
 
 [msdn-cs]: https://docs.microsoft.com/ru-ru/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
+[team-code-cs]: http://rsdn.org/?article/mag/200401/codestyle.XML
 
 ## Python
 
 [Pep 8][pep-8] - перевод [оригинального][origin-pep-8] style-guide.
 
-[Zen of Python](https://www.python.org/dev/peps/pep-0020/#the-zen-of-python) - Перевод с [wiki](https://ru.wikipedia.org/wiki/Python#%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F):  
+[Zen of Python][pyzen-origin] - Перевод с [wiki][pyzen-wiki]:  
 
      1	Красивое лучше, чем уродливое.
      2	Явное лучше, чем неявное.
@@ -83,6 +89,8 @@
 
 [pep-8]: https://pythonworld.ru/osnovy/pep-8-rukovodstvo-po-napisaniyu-koda-na-python.html
 [origin-pep-8]: https://www.python.org/dev/peps/pep-0008/
+[pyzen-origin]: https://www.python.org/dev/peps/pep-0020/#the-zen-of-python
+[pyzen-wiki]: https://ru.wikipedia.org/wiki/Python#%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F
 
 ---
 
