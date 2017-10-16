@@ -2,9 +2,20 @@
 
 Почему? Да потому что так ваш код будет красивее, а зачастую и эффективнее.  
 
-**Буду рад, если вы тоже присоединитесь к расширению данного справочника.**
+**ВСЕГДА** стоит помнить об этих [трех принципах](https://habrahabr.ru/post/144611/):
 
-А еще сейчас, зачастую, применяются методы авто-форматирования, которые сильно облегчают жизнь, особенно в таких языках, как Go ([gofmt][gofmt]) и Python ([autopep8][autopep8]).
+- **KISS** (Keep It Simple Stupid - делай это проще, идиот!)  
+Гласит, что для решения поставленных задач необходимо выбирать наиболее простое решение.
+- **YAGNI** (You Ain’t Gonne Need It - вам это не понадобится)  
+Это значит, что то, что не задумано в системе, не должно появляться в коде.
+- **DRY** (Don’t Repeat Yourself - не повторяйся, или **DIE** - Duplication Is Evil)  
+Этот принцип призывает вас воздержаться от дублирования кода. 
+
+А еще стоит прочитать [эту статью](https://tproger.ru/translations/15-rules-for-writing-quality-code/).
+
+## AutoFmt
+
+Сейчас, зачастую, применяются методы авто-форматирования, которые сильно облегчают жизнь, особенно в таких языках, как Go ([gofmt][gofmt]) и Python ([autopep8][autopep8]).
 
 [gofmt]: https://golang.org/cmd/gofmt/
 [autopep8]: https://pypi.python.org/pypi/autopep8/
@@ -36,6 +47,14 @@
 [misra]: https://en.wikipedia.org/wiki/MISRA_C
 [hicpp]: http://www.codingstandard.com/section/index/
 
+## C#
+
+[Microsoft C# style][msdn-cs] - Соглашения о написании кода на C#
+
+[Соглашения по оформлению кода команды RSDN](http://rsdn.org/?article/mag/200401/codestyle.XML)
+
+[msdn-cs]: https://docs.microsoft.com/ru-ru/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
+
 ## Python
 
 [Pep 8][pep-8] - перевод [оригинального][origin-pep-8] style-guide.
@@ -64,3 +83,7 @@
 
 [pep-8]: https://pythonworld.ru/osnovy/pep-8-rukovodstvo-po-napisaniyu-koda-na-python.html
 [origin-pep-8]: https://www.python.org/dev/peps/pep-0008/
+
+---
+
+**Буду рад, если вы тоже присоединитесь к расширению данного справочника.**
