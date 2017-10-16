@@ -23,7 +23,7 @@
 
 [HIC++][hicpp] - весьма популярный и очень полный стандарт
 
-[MISRA C/C++][misra] - ссылка на вики еще одного довольно популярного и большого стандарта
+[MISRA C/C++][misra] - ссылка на вики еще одного популярного и объемного стандарта
 
 [cpp-core-guidelines]: https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md#S-philosophy
 [habr-core-guideline]: https://habrahabr.ru/post/267413/
